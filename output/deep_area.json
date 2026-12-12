@@ -1,0 +1,15 @@
+{
+ "population_total": 268406,
+ "source": "سرشماری ۱۳۹۵ (۲۶۸٬۴۰۶ نفر)",
+ "area_official_km2": 16.51,
+ "method": "توزیع جمعیت منطقه به نسبت مساحت ساختمانی هر ناحیه",
+ "road_quality": {
+  "maxspeed": "1914/4698 (41%)",
+  "lanes": "130/4698 (3%)",
+  "surface": "347/4698 (7%)",
+  "oneway": "806/4698 (17%)",
+  "total_segments": 4698,
+  "main_roads": 520,
+  "named_share": "3452/4698 (73%)"
+ }
+}

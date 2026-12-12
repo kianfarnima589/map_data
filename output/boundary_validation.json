@@ -1,0 +1,13 @@
+{
+ "osm_area_km2": 16.468,
+ "official_area_km2": 16.51,
+ "official_population_2016": 268406,
+ "official_nahiya": 6,
+ "official_mahalle": 9,
+ "overture_area_km2": 16.466,
+ "agreement_iou": 99.99,
+ "symmetric_difference_km2": 0.002,
+ "max_deviation_m": 690.0,
+ "pois_only_in_osm": 0,
+ "pois_only_in_overture": 0
+}

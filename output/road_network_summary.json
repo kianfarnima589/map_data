@@ -1,0 +1,16 @@
+{
+ "nodes": 11149,
+ "edges": 12583,
+ "connected_components": 138,
+ "largest_component_nodes": 10427,
+ "deadends": 2508,
+ "deadend_ratio_pct": 22.5,
+ "avg_degree": 2.257,
+ "walkable_segments": 964,
+ "walkable_share_pct": 20.5,
+ "surface_known": 347,
+ "surface_known_pct": 7.4,
+ "named_segments": 3452,
+ "named_share_pct": 73.5,
+ "total_segments": 4698
+}

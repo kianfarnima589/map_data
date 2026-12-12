@@ -1,0 +1,451 @@
+{
+ "master_places": {
+  "osm_id": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "نام": {
+   "missing": 271,
+   "total": 1079,
+   "missing_pct": 25.1
+  },
+  "نام انگلیسی": {
+   "missing": 985,
+   "total": 1079,
+   "missing_pct": 91.3
+  },
+  "نام دیگر": {
+   "missing": 1075,
+   "total": 1079,
+   "missing_pct": 99.6
+  },
+  "آدرس": {
+   "missing": 857,
+   "total": 1079,
+   "missing_pct": 79.4
+  },
+  "کد پستی": {
+   "missing": 1055,
+   "total": 1079,
+   "missing_pct": 97.8
+  },
+  "تلفن": {
+   "missing": 881,
+   "total": 1079,
+   "missing_pct": 81.6
+  },
+  "وب‌سایت": {
+   "missing": 1021,
+   "total": 1079,
+   "missing_pct": 94.6
+  },
+  "ساعت کاری": {
+   "missing": 943,
+   "total": 1079,
+   "missing_pct": 87.4
+  },
+  "برند": {
+   "missing": 1036,
+   "total": 1079,
+   "missing_pct": 96.0
+  },
+  "اپراتور": {
+   "missing": 998,
+   "total": 1079,
+   "missing_pct": 92.5
+  },
+  "ویکی‌پدیا": {
+   "missing": 1079,
+   "total": 1079,
+   "missing_pct": 100.0
+  },
+  "عرض جغرافیایی": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "طول جغرافیایی": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "دسته": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "دسته (فارسی)": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "زیردسته": {
+   "missing": 4,
+   "total": 1079,
+   "missing_pct": 0.4
+  },
+  "زیردسته (فارسی)": {
+   "missing": 4,
+   "total": 1079,
+   "missing_pct": 0.4
+  },
+  "منبع": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "ناحیه": {
+   "missing": 10,
+   "total": 1079,
+   "missing_pct": 0.9
+  },
+  "محله": {
+   "missing": 8,
+   "total": 1079,
+   "missing_pct": 0.7
+  },
+  "شناسه ساختمان": {
+   "missing": 114,
+   "total": 1079,
+   "missing_pct": 10.6
+  },
+  "فاصله تا ساختمان (متر)": {
+   "missing": 114,
+   "total": 1079,
+   "missing_pct": 10.6
+  },
+  "داخل ساختمان": {
+   "missing": 114,
+   "total": 1079,
+   "missing_pct": 10.6
+  },
+  "مساحت ساختمان (مترمربع)": {
+   "missing": 114,
+   "total": 1079,
+   "missing_pct": 10.6
+  },
+  "طبقات ساختمان": {
+   "missing": 1076,
+   "total": 1079,
+   "missing_pct": 99.7
+  },
+  "نشانی ساختمان": {
+   "missing": 1069,
+   "total": 1079,
+   "missing_pct": 99.1
+  },
+  "دسته یکپارچه": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "تلفن استاندارد": {
+   "missing": 881,
+   "total": 1079,
+   "missing_pct": 81.6
+  },
+  "وضعیت تلفن": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "وب‌سایت استاندارد": {
+   "missing": 1021,
+   "total": 1079,
+   "missing_pct": 94.6
+  },
+  "اینستاگرام": {
+   "missing": 1077,
+   "total": 1079,
+   "missing_pct": 99.8
+  },
+  "روزهای کاری": {
+   "missing": 1004,
+   "total": 1079,
+   "missing_pct": 93.0
+  },
+  "ساعت شروع": {
+   "missing": 951,
+   "total": 1079,
+   "missing_pct": 88.1
+  },
+  "ساعت پایان": {
+   "missing": 951,
+   "total": 1079,
+   "missing_pct": 88.1
+  },
+  "تاریخ مشاهده": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "سطح اطمینان": {
+   "missing": 0,
+   "total": 1079,
+   "missing_pct": 0.0
+  },
+  "شناسه ویکی‌داده": {
+   "missing": 1077,
+   "total": 1079,
+   "missing_pct": 99.8
+  },
+  "شرح ویکی‌داده": {
+   "missing": 1078,
+   "total": 1079,
+   "missing_pct": 99.9
+  }
+ },
+ "buildings": {
+  "osm_id": {
+   "missing": 0,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "نام": {
+   "missing": 10178,
+   "total": 10401,
+   "missing_pct": 97.9
+  },
+  "نام انگلیسی": {
+   "missing": 10389,
+   "total": 10401,
+   "missing_pct": 99.9
+  },
+  "نام دیگر": {
+   "missing": 10400,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "آدرس": {
+   "missing": 10382,
+   "total": 10401,
+   "missing_pct": 99.8
+  },
+  "کد پستی": {
+   "missing": 10400,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "تلفن": {
+   "missing": 10400,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "وب‌سایت": {
+   "missing": 10400,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "ساعت کاری": {
+   "missing": 10399,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "برند": {
+   "missing": 10397,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "اپراتور": {
+   "missing": 10397,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "ویکی‌پدیا": {
+   "missing": 10401,
+   "total": 10401,
+   "missing_pct": 100.0
+  },
+  "عرض جغرافیایی": {
+   "missing": 0,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "طول جغرافیایی": {
+   "missing": 0,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "نوع ساختمان": {
+   "missing": 9639,
+   "total": 10401,
+   "missing_pct": 92.7
+  },
+  "نوع ساختمان (فارسی)": {
+   "missing": 9729,
+   "total": 10401,
+   "missing_pct": 93.5
+  },
+  "طبقات": {
+   "missing": 10313,
+   "total": 10401,
+   "missing_pct": 99.2
+  },
+  "مساحت (مترمربع)": {
+   "missing": 4,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "کاربری": {
+   "missing": 10148,
+   "total": 10401,
+   "missing_pct": 97.6
+  },
+  "منبع": {
+   "missing": 0,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "ناحیه": {
+   "missing": 5,
+   "total": 10401,
+   "missing_pct": 0.0
+  },
+  "محله": {
+   "missing": 0,
+   "total": 10401,
+   "missing_pct": 0.0
+  }
+ },
+ "streets": {
+  "osm_id": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "نام": {
+   "missing": 1246,
+   "total": 4698,
+   "missing_pct": 26.5
+  },
+  "نام انگلیسی": {
+   "missing": 4529,
+   "total": 4698,
+   "missing_pct": 96.4
+  },
+  "نام دیگر": {
+   "missing": 4532,
+   "total": 4698,
+   "missing_pct": 96.5
+  },
+  "آدرس": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "کد پستی": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "تلفن": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "وب‌سایت": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "ساعت کاری": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "برند": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "اپراتور": {
+   "missing": 4696,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "ویکی‌پدیا": {
+   "missing": 4698,
+   "total": 4698,
+   "missing_pct": 100.0
+  },
+  "عرض جغرافیایی": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "طول جغرافیایی": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "نوع معبر": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "نوع معبر (فارسی)": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "طول (متر)": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "سطح": {
+   "missing": 4351,
+   "total": 4698,
+   "missing_pct": 92.6
+  },
+  "خطوط": {
+   "missing": 4568,
+   "total": 4698,
+   "missing_pct": 97.2
+  },
+  "یک‌طرفه": {
+   "missing": 3892,
+   "total": 4698,
+   "missing_pct": 82.8
+  },
+  "سرعت مجاز": {
+   "missing": 2784,
+   "total": 4698,
+   "missing_pct": 59.3
+  },
+  "پل": {
+   "missing": 4631,
+   "total": 4698,
+   "missing_pct": 98.6
+  },
+  "تونل": {
+   "missing": 4690,
+   "total": 4698,
+   "missing_pct": 99.8
+  },
+  "منبع": {
+   "missing": 0,
+   "total": 4698,
+   "missing_pct": 0.0
+  },
+  "ناحیه": {
+   "missing": 62,
+   "total": 4698,
+   "missing_pct": 1.3
+  },
+  "محله": {
+   "missing": 62,
+   "total": 4698,
+   "missing_pct": 1.3
+  }
+ },
+ "counts": {
+  "master_places": 1079,
+  "buildings": 10401,
+  "streets": 4698,
+  "transport": 776,
+  "landuse": 167,
+  "wikidata_enriched": 2
+ }
+}
