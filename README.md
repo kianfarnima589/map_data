@@ -57,3 +57,12 @@ Overture در ایران پوشش کم دارد؛ بیشترین ارزش آن �
 - master_places.csv: تاکسونومی یکپارچه، تماس استاندارد، ساعت کاری، اتصال به ساختمان، سطح اطمینان.
 - metro_stations.csv / metro_lines.csv (GTFS مترو تهران)، accessibility.csv، population_estimates.csv.
 - road_quality.json.
+
+## تحلیل تصمیم (13_decision.py)
+- `output/sensitivity_coverage.csv`: پوشش پارک، مدرسه و درمان در ۶ سناریوی فرض جمعیت و ۵ شعاع.
+- `output/sensitivity_mc.csv` و `sensitivity_summary.json`: بازه نتیجه در ۳۰۰ نمونه مونته‌کارلو.
+- `output/optimal_siting.csv`: سه نقطه برتر برای ساخت پارک، مدرسه یا مرکز درمانی جدید.
+- `output/barriers_crossing.csv`: سهم جمعیتی که مسیرش تا هر خدمت از بزرگراه یا ریل می‌گذرد.
+- `output/walk_isolation.csv`: ساختمان‌های بیش از ۸۰ متر دور از معبر پیاده.
+- `output/priority_index.csv`: شاخص مرکب اولویت برای ۶ ناحیه.
+- `output/report_decision_fa.md`: گزارش کوتاه این چهار تحلیل.
